@@ -1,0 +1,665 @@
+{
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "name": "Dr. Sadia Afridi",
+      "email": "admin@saggcc.edu.pk",
+      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "role": "admin",
+      "department": "Department of Computer Science",
+      "designation": "FYP Coordinator / Administrator",
+      "phone": "+92-91-9210455",
+      "regNo": "STAFF-001",
+      "active": true,
+      "createdAt": "2026-10-23T10:22:23.652Z"
+    },
+    {
+      "id": "usr-sup-1",
+      "name": "Prof. Ayesha Siddiqui",
+      "email": "ayesha.siddiqui@saggcc.edu.pk",
+      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "role": "supervisor",
+      "department": "Department of Computer Science",
+      "designation": "Assistant Professor (Web & Software Engineering)",
+      "phone": "+92-300-5550112",
+      "regNo": "FAC-104",
+      "expertise": [
+        "Web Engineering",
+        "Cloud Systems",
+        "Software Architecture"
+      ],
+      "active": true,
+      "createdAt": "2026-10-25T10:22:23.654Z"
+    },
+    {
+      "id": "usr-sup-2",
+      "name": "Ms. Hina Gul",
+      "email": "hina.gul@saggcc.edu.pk",
+      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "role": "supervisor",
+      "department": "Department of Computer Science",
+      "designation": "Lecturer (AI & Data Science)",
+      "phone": "+92-301-5550198",
+      "regNo": "FAC-112",
+      "expertise": [
+        "Machine Learning",
+        "NLP",
+        "Database Systems"
+      ],
+      "active": true,
+      "createdAt": "2026-10-28T10:22:23.654Z"
+    },
+    {
+      "id": "usr-stu-1",
+      "name": "Maryam Khan",
+      "email": "maryam.khan@saggcc.edu.pk",
+      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "role": "student",
+      "department": "Department of Computer Science",
+      "batch": "BS CS 2022-2026",
+      "regNo": "SBBWU-CS-2201",
+      "phone": "+92-333-5550101",
+      "groupMembers": [
+        "Maryam Khan",
+        "Fouzia Khan",
+        "Hifza Nadeem"
+      ],
+      "active": true,
+      "createdAt": "2026-11-02T10:22:23.654Z"
+    },
+    {
+      "id": "usr-stu-2",
+      "name": "Fouzia Khan",
+      "email": "fouzia.khan@saggcc.edu.pk",
+      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "role": "student",
+      "department": "Department of Computer Science",
+      "batch": "BS CS 2022-2026",
+      "regNo": "SBBWU-CS-2202",
+      "phone": "+92-333-5550102",
+      "groupMembers": [
+        "Maryam Khan",
+        "Fouzia Khan",
+        "Hifza Nadeem"
+      ],
+      "active": true,
+      "createdAt": "2026-11-02T10:22:23.654Z"
+    },
+    {
+      "id": "usr-stu-3",
+      "name": "Hifza Nadeem",
+      "email": "hifza.nadeem@saggcc.edu.pk",
+      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "role": "student",
+      "department": "Department of Computer Science",
+      "batch": "BS CS 2022-2026",
+      "regNo": "SBBWU-CS-2203",
+      "phone": "+92-333-5550103",
+      "groupMembers": [
+        "Maryam Khan",
+        "Fouzia Khan",
+        "Hifza Nadeem"
+      ],
+      "active": true,
+      "createdAt": "2026-11-02T10:22:23.654Z"
+    },
+    {
+      "id": "usr-stu-4",
+      "name": "Zainab Tariq",
+      "email": "zainab.tariq@saggcc.edu.pk",
+      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "role": "student",
+      "department": "Department of Computer Science",
+      "batch": "BS CS 2022-2026",
+      "regNo": "SBBWU-CS-2214",
+      "phone": "+92-345-5550140",
+      "groupMembers": [
+        "Zainab Tariq",
+        "Sana Qureshi"
+      ],
+      "active": true,
+      "createdAt": "2026-11-06T10:22:23.655Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "Smart FYP Management & Progress Tracking System with AI Assistance",
+      "domain": "Web Engineering & EdTech",
+      "session": "2025-2026",
+      "studentIds": [
+        "usr-stu-1",
+        "usr-stu-2",
+        "usr-stu-3"
+      ],
+      "leadStudentId": "usr-stu-1",
+      "supervisorId": "usr-sup-1",
+      "status": "In Progress",
+      "proposal": {
+        "title": "Smart FYP Management & Progress Tracking System with AI Assistance",
+        "abstract": "A centralized web platform that manages the entire Final Year Project lifecycle from proposal submission and supervisor review to task tracking, weekly progress updates, chapter-wise thesis revisions, and final report approval, enhanced with limited AI assistance for proposal wording and initial milestone planning.",
+        "problemStatement": "In many academic settings, FYP activities are managed across separate emails, messaging applications, and manual records. This fragments deadlines, task ownership, document versions, and chapter-wise supervisor feedback.",
+        "objectives": [
+          "Develop a centralized web platform covering proposal submission through final thesis review.",
+          "Provide role-based dashboards for Students, Supervisors, and Administrators.",
+          "Support separate thesis chapter uploads with revision tracking and chapter-wise feedback.",
+          "Integrate ethical AI assistance for proposal wording refinement and initial milestone suggestions."
+        ],
+        "methodology": "Agile iterative development across 10 weeks using React.js, React Router, Tailwind CSS, Node.js, Express.js, Firebase Auth/Firestore/Storage, and an AI API.",
+        "technologies": "HTML, CSS, Tailwind CSS, JavaScript, React.js, Node.js, Express.js, Firebase Authentication, Cloud Firestore, Firebase Cloud Storage, AI API",
+        "status": "Approved",
+        "submittedAt": "2026-11-10T10:22:23.671Z",
+        "reviewedAt": "2026-11-14T10:22:23.671Z",
+        "reviewerName": "Prof. Ayesha Siddiqui",
+        "supervisorComment": "Well-structured and practically valuable proposal for our department. Clearly maintain the academic integrity boundary on the AI assistant module (suggestions only, no thesis writing). Approved to proceed with Phase 1.",
+        "attachment": {
+          "originalName": "Smart-FYP-Proposal.txt",
+          "storedName": "sample-proposal-smart-fyp.txt",
+          "mimeType": "text/plain",
+          "size": 426,
+          "uploadedAt": "2026-11-10T10:22:23.671Z"
+        },
+        "history": [
+          {
+            "status": "Pending Review",
+            "note": "Initial proposal submitted by Maryam Khan (on behalf of group).",
+            "by": "Maryam Khan",
+            "at": "2026-11-10T10:22:23.671Z"
+          },
+          {
+            "status": "Approved",
+            "note": "Approved with note to keep AI scope strictly limited to wording improvement and milestone planning.",
+            "by": "Prof. Ayesha Siddiqui",
+            "at": "2026-11-14T10:22:23.671Z"
+          }
+        ]
+      },
+      "finalReport": {
+        "status": "Not Submitted",
+        "submittedAt": null,
+        "reviewedAt": null,
+        "supervisorComment": "",
+        "notes": "",
+        "attachment": null
+      },
+      "createdAt": "2026-11-07T10:22:23.671Z",
+      "updatedAt": "2026-12-21T10:22:23.671Z"
+    },
+    {
+      "id": "proj-2",
+      "title": "Smart Campus Library Seat & Resource Reservation System",
+      "domain": "Campus Automation",
+      "session": "2025-2026",
+      "studentIds": [
+        "usr-stu-4"
+      ],
+      "leadStudentId": "usr-stu-4",
+      "supervisorId": "usr-sup-2",
+      "status": "Proposal Review",
+      "proposal": {
+        "title": "Smart Campus Library Seat & Resource Reservation System",
+        "abstract": "A responsive web system enabling students to check real-time study seat availability, reserve textbooks, and receive automated due-date notifications, with analytics for librarians.",
+        "problemStatement": "During examination weeks, students struggle to find available library seats and reference books due to the lack of a digital booking and availability portal.",
+        "objectives": [
+          "Build real-time seat status maps and time-slot reservations.",
+          "Provide QR-based check-in simulation and overdue book alerts.",
+          "Give library administrators utilization insights."
+        ],
+        "methodology": "Component-driven web architecture with Express REST API and Firestore real-time updates.",
+        "technologies": "React.js, Tailwind CSS, Node.js, Express.js, Cloud Firestore",
+        "status": "Pending Review",
+        "submittedAt": "2026-12-18T10:22:23.671Z",
+        "reviewedAt": null,
+        "reviewerName": null,
+        "supervisorComment": "",
+        "attachment": null,
+        "history": [
+          {
+            "status": "Pending Review",
+            "note": "Proposal submitted for initial supervisor evaluation.",
+            "by": "Zainab Tariq",
+            "at": "2026-12-18T10:22:23.671Z"
+          }
+        ]
+      },
+      "finalReport": {
+        "status": "Not Submitted",
+        "submittedAt": null,
+        "reviewedAt": null,
+        "supervisorComment": "",
+        "notes": "",
+        "attachment": null
+      },
+      "createdAt": "2026-12-10T10:22:23.671Z",
+      "updatedAt": "2026-12-18T10:22:23.671Z"
+    },
+    {
+      "id": "proj-b1ed74f9",
+      "title": "Untitled FYP Proposal",
+      "domain": "Computer Science",
+      "session": "2025-2026",
+      "studentIds": [],
+      "leadStudentId": "usr-65451af4",
+      "supervisorId": "usr-sup-1",
+      "status": "Proposal Draft",
+      "proposal": {
+        "title": "",
+        "abstract": "",
+        "problemStatement": "",
+        "objectives": [],
+        "methodology": "",
+        "technologies": "",
+        "status": "Draft",
+        "submittedAt": null,
+        "reviewedAt": null,
+        "reviewerName": null,
+        "supervisorComment": "",
+        "attachment": null,
+        "history": []
+      },
+      "finalReport": {
+        "status": "Not Submitted",
+        "submittedAt": null,
+        "reviewedAt": null,
+        "supervisorComment": "",
+        "notes": "",
+        "attachment": null
+      },
+      "createdAt": "2026-12-22T10:35:39.100Z",
+      "updatedAt": "2026-12-22T10:35:39.100Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "tsk-1",
+      "projectId": "proj-1",
+      "title": "Requirement gathering and planning",
+      "description": "Finalize FYP scope, functional requirements, and user role matrix.",
+      "weekLabel": "Week 1",
+      "deliverable": "Project scope and requirements",
+      "dueDate": "2026-11-22",
+      "status": "Completed",
+      "priority": "High",
+      "assignee": "Maryam Khan",
+      "source": "Supervisor",
+      "createdAt": "2026-11-15T10:22:23.671Z"
+    },
+    {
+      "id": "tsk-2",
+      "projectId": "proj-1",
+      "title": "System analysis and interface planning",
+      "description": "Prepare use cases, ERD/Firestore schema, and dashboard wireframes.",
+      "weekLabel": "Week 2",
+      "deliverable": "Use cases and initial page designs",
+      "dueDate": "2026-11-29",
+      "status": "Completed",
+      "priority": "High",
+      "assignee": "Fouzia Khan",
+      "source": "Supervisor",
+      "createdAt": "2026-11-15T10:22:23.671Z"
+    },
+    {
+      "id": "tsk-3",
+      "projectId": "proj-1",
+      "title": "Database and application setup",
+      "description": "Configure Express backend, React Vite client, Tailwind CSS, and Firestore rules.",
+      "weekLabel": "Week 3",
+      "deliverable": "Firestore structure and project setup",
+      "dueDate": "2026-12-06",
+      "status": "Completed",
+      "priority": "High",
+      "assignee": "Hifza Nadeem",
+      "source": "Supervisor",
+      "createdAt": "2026-11-22T10:22:23.671Z"
+    },
+    {
+      "id": "tsk-4",
+      "projectId": "proj-1",
+      "title": "Frontend development (Student, Supervisor, Admin)",
+      "description": "Build reusable dashboard layout, role-specific pages, forms, and status badges.",
+      "weekLabel": "Week 4-5",
+      "deliverable": "Student, supervisor, and admin interfaces",
+      "dueDate": "2026-12-20",
+      "status": "In Progress",
+      "priority": "High",
+      "assignee": "All Members",
+      "source": "Supervisor",
+      "createdAt": "2026-11-30T10:22:23.671Z"
+    },
+    {
+      "id": "tsk-5",
+      "projectId": "proj-1",
+      "title": "Authentication and database integration",
+      "description": "Wire Firebase Auth/Firestore or local JWT persistence with role-based access.",
+      "weekLabel": "Week 6-7",
+      "deliverable": "Core features connected to backend/Firebase",
+      "dueDate": "2027-01-03",
+      "status": "In Progress",
+      "priority": "High",
+      "assignee": "Maryam Khan",
+      "source": "Supervisor",
+      "createdAt": "2026-12-08T10:22:23.671Z"
+    },
+    {
+      "id": "tsk-6",
+      "projectId": "proj-1",
+      "title": "AI-assisted features and thesis chapter module",
+      "description": "Implement proposal wording improver, milestone planner, and versioned chapter uploads.",
+      "weekLabel": "Week 8",
+      "deliverable": "Proposal suggestions and chapter upload workflow",
+      "dueDate": "2027-01-10",
+      "status": "To Do",
+      "priority": "Medium",
+      "assignee": "Fouzia Khan",
+      "source": "Supervisor",
+      "createdAt": "2026-12-08T10:22:23.671Z"
+    },
+    {
+      "id": "tsk-7",
+      "projectId": "proj-1",
+      "title": "Testing and chapter review workflow fixes",
+      "description": "Run end-to-end tests across proposal, weekly progress, chapter review, and admin export.",
+      "weekLabel": "Week 9",
+      "deliverable": "Tested proposal, progress, and thesis submission features",
+      "dueDate": "2027-01-17",
+      "status": "To Do",
+      "priority": "Medium",
+      "assignee": "Hifza Nadeem",
+      "source": "Supervisor",
+      "createdAt": "2026-12-12T10:22:23.671Z"
+    },
+    {
+      "id": "tsk-8",
+      "projectId": "proj-1",
+      "title": "Documentation, final report, and demo preparation",
+      "description": "Compile complete thesis PDF, user guide, and viva presentation slides.",
+      "weekLabel": "Week 10",
+      "deliverable": "Final documentation and presentation",
+      "dueDate": "2027-01-24",
+      "status": "To Do",
+      "priority": "High",
+      "assignee": "All Members",
+      "source": "Supervisor",
+      "createdAt": "2026-12-12T10:22:23.672Z"
+    }
+  ],
+  "weeklyReports": [
+    {
+      "id": "wr-1",
+      "projectId": "proj-1",
+      "weekNumber": 3,
+      "title": "Week 3: Backend & Database Setup Complete",
+      "summary": "Initialized Express.js REST API, React + Tailwind frontend structure, and drafted Cloud Firestore and Storage security rules.",
+      "accomplishments": "Completed folder architecture, created authentication endpoints, and tested file uploads.",
+      "nextSteps": "Start building Student, Supervisor, and Administrator dashboard interfaces.",
+      "blockers": "Pending institutional Firebase project credentials; local demo mode is active for testing.",
+      "submittedBy": "Hifza Nadeem",
+      "submittedAt": "2026-12-07T10:22:23.672Z",
+      "attachment": null,
+      "comments": [
+        {
+          "id": "c-wr-1",
+          "authorId": "usr-sup-1",
+          "authorName": "Prof. Ayesha Siddiqui",
+          "authorRole": "supervisor",
+          "text": "Great progress on the architecture. Dual mode (local + Firebase) is a smart fallback for departmental viva demos.",
+          "createdAt": "2026-12-08T10:22:23.672Z"
+        }
+      ]
+    },
+    {
+      "id": "wr-2",
+      "projectId": "proj-1",
+      "weekNumber": 4,
+      "title": "Week 4: Role-Based Dashboards & Proposal Module",
+      "summary": "Implemented login/registration flow, Student dashboard, proposal submission/revision workflow, and initial Supervisor review views.",
+      "accomplishments": "Built responsive sidebar navigation, status badges, proposal status history, and task completion bars.",
+      "nextSteps": "Upload Literature Review v1 and refine AI wording assistant prompts.",
+      "blockers": "None at this stage.",
+      "submittedBy": "Maryam Khan",
+      "submittedAt": "2026-12-17T10:22:23.672Z",
+      "attachment": null,
+      "comments": [
+        {
+          "id": "c-wr-2",
+          "authorId": "usr-sup-1",
+          "authorName": "Prof. Ayesha Siddiqui",
+          "authorRole": "supervisor",
+          "text": "UI looks clean and easy to navigate. Please make sure the AI assistant displays a clear academic integrity reminder.",
+          "createdAt": "2026-12-19T10:22:23.672Z"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch-p1-1",
+      "projectId": "proj-1",
+      "key": "introduction",
+      "title": "Introduction",
+      "order": 1,
+      "status": "Approved",
+      "versions": [
+        {
+          "versionNumber": 1,
+          "originalName": "Chapter1-Introduction-v1.txt",
+          "storedName": "sample-ch1-intro-v2.txt",
+          "mimeType": "text/plain",
+          "size": 748,
+          "notes": "Initial draft covering background, problem statement, and objectives.",
+          "uploadedBy": "Maryam Khan",
+          "uploadedAt": "2026-12-02T10:22:23.672Z"
+        },
+        {
+          "versionNumber": 2,
+          "originalName": "Chapter1-Introduction-v2.txt",
+          "storedName": "sample-ch1-intro-v2.txt",
+          "mimeType": "text/plain",
+          "size": 748,
+          "notes": "Added scope boundaries and refined problem statement as requested.",
+          "uploadedBy": "Maryam Khan",
+          "uploadedAt": "2026-12-12T10:22:23.672Z"
+        }
+      ],
+      "comments": [
+        {
+          "id": "chc-1",
+          "authorId": "usr-sup-1",
+          "authorName": "Prof. Ayesha Siddiqui",
+          "authorRole": "supervisor",
+          "text": "Please clarify the exact scope of the AI module in Section 1.3 and tighten the problem statement.",
+          "action": "Corrections Requested",
+          "versionNumber": 1,
+          "createdAt": "2026-12-05T10:22:23.672Z"
+        },
+        {
+          "id": "chc-2",
+          "authorId": "usr-sup-1",
+          "authorName": "Prof. Ayesha Siddiqui",
+          "authorRole": "supervisor",
+          "text": "Much clearer now. Chapter 1 (Introduction) is approved.",
+          "action": "Approved",
+          "versionNumber": 2,
+          "createdAt": "2026-12-14T10:22:23.672Z"
+        }
+      ],
+      "updatedAt": "2026-12-14T10:22:23.672Z"
+    },
+    {
+      "id": "ch-p1-2",
+      "projectId": "proj-1",
+      "key": "literature_review",
+      "title": "Literature Review",
+      "order": 2,
+      "status": "Corrections Requested",
+      "versions": [
+        {
+          "versionNumber": 1,
+          "originalName": "Chapter2-Literature-Review-v1.txt",
+          "storedName": "sample-ch2-lit-review-v1.txt",
+          "mimeType": "text/plain",
+          "size": 401,
+          "notes": "Reviewed 8 existing FYP management portals and identified research gaps.",
+          "uploadedBy": "Fouzia Khan",
+          "uploadedAt": "2026-12-16T10:22:23.672Z"
+        }
+      ],
+      "comments": [
+        {
+          "id": "chc-3",
+          "authorId": "usr-sup-1",
+          "authorName": "Prof. Ayesha Siddiqui",
+          "authorRole": "supervisor",
+          "text": "Add a comparative feature table contrasting existing tools against your proposed system, and include 3 more recent citations (2022–2025).",
+          "action": "Corrections Requested",
+          "versionNumber": 1,
+          "createdAt": "2026-12-20T10:22:23.672Z"
+        }
+      ],
+      "updatedAt": "2026-12-20T10:22:23.672Z"
+    },
+    {
+      "id": "ch-p1-3",
+      "projectId": "proj-1",
+      "key": "methodology",
+      "title": "Methodology",
+      "order": 3,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-11-07T10:22:23.672Z"
+    },
+    {
+      "id": "ch-p1-4",
+      "projectId": "proj-1",
+      "key": "results",
+      "title": "Results",
+      "order": 4,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-11-07T10:22:23.672Z"
+    },
+    {
+      "id": "ch-p1-5",
+      "projectId": "proj-1",
+      "key": "conclusion",
+      "title": "Conclusion",
+      "order": 5,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-11-07T10:22:23.672Z"
+    },
+    {
+      "id": "ch-p2-1",
+      "projectId": "proj-2",
+      "key": "introduction",
+      "title": "Introduction",
+      "order": 1,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-12-10T10:22:23.673Z"
+    },
+    {
+      "id": "ch-p2-2",
+      "projectId": "proj-2",
+      "key": "literature_review",
+      "title": "Literature Review",
+      "order": 2,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-12-10T10:22:23.673Z"
+    },
+    {
+      "id": "ch-p2-3",
+      "projectId": "proj-2",
+      "key": "methodology",
+      "title": "Methodology",
+      "order": 3,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-12-10T10:22:23.673Z"
+    },
+    {
+      "id": "ch-p2-4",
+      "projectId": "proj-2",
+      "key": "results",
+      "title": "Results",
+      "order": 4,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-12-10T10:22:23.673Z"
+    },
+    {
+      "id": "ch-p2-5",
+      "projectId": "proj-2",
+      "key": "conclusion",
+      "title": "Conclusion",
+      "order": 5,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-12-10T10:22:23.673Z"
+    },
+    {
+      "id": "ch-proj-b1ed74f9-1",
+      "projectId": "proj-b1ed74f9",
+      "key": "introduction",
+      "title": "Introduction",
+      "order": 1,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-12-22T10:35:39.101Z"
+    },
+    {
+      "id": "ch-proj-b1ed74f9-2",
+      "projectId": "proj-b1ed74f9",
+      "key": "literature_review",
+      "title": "Literature Review",
+      "order": 2,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-12-22T10:35:39.101Z"
+    },
+    {
+      "id": "ch-proj-b1ed74f9-3",
+      "projectId": "proj-b1ed74f9",
+      "key": "methodology",
+      "title": "Methodology",
+      "order": 3,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-12-22T10:35:39.101Z"
+    },
+    {
+      "id": "ch-proj-b1ed74f9-4",
+      "projectId": "proj-b1ed74f9",
+      "key": "results",
+      "title": "Results",
+      "order": 4,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-12-22T10:35:39.101Z"
+    },
+    {
+      "id": "ch-proj-b1ed74f9-5",
+      "projectId": "proj-b1ed74f9",
+      "key": "conclusion",
+      "title": "Conclusion",
+      "order": 5,
+      "status": "Not Submitted",
+      "versions": [],
+      "comments": [],
+      "updatedAt": "2026-12-22T10:35:39.101Z"
+    }
+  ]
+}

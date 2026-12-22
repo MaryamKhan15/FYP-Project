@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2137" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <!-- Minimalist Graduation Cap -->
+  <path
+    d="M32 17L12 26.5L32 36L52 26.5L32 17Z"
+    fill="#FFFFFF"
+    fill-opacity="0.96"
+  />
+  <path
+    d="M20 32.5V41.2C20 41.2 24.8 46 32 46C39.2 46 44 41.2 44 41.2V32.5L32 38.2L20 32.5Z"
+    fill="#FFFFFF"
+    fill-opacity="0.88"
+  />
+  <!-- Tassel -->
+  <path
+    d="M50 28V39.5"
+    stroke="#93C5FD"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+  <circle cx="50" cy="41.5" r="2.6" fill="#93C5FD" />
+  <!-- Smart AI Spark Accent -->
+  <path
+    d="M49 12L50.3 15.2L53.5 16.5L50.3 17.8L49 21L47.7 17.8L44.5 16.5L47.7 15.2L49 12Z"
+    fill="#7DD3FC"
+  />
+</svg>
