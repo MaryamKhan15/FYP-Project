@@ -3,23 +3,23 @@
     {
       "id": "usr-admin-1",
       "name": "Dr. Sadia Afridi",
-      "email": "admin@saggcc.edu.pk",
-      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "email": "admin@smartfyp.app",
+      "passwordHash": "$2a$10$n/A41u6/5iLrfSgkkXfhPuCsf6H9WdyEbiaTOwJ95Q9d3ocK/KFRC",
       "role": "admin",
-      "department": "Department of Computer Science",
+      "department": "Computer Science",
       "designation": "FYP Coordinator / Administrator",
       "phone": "+92-91-9210455",
       "regNo": "STAFF-001",
       "active": true,
-      "createdAt": "2026-10-23T10:22:23.652Z"
+      "createdAt": "2026-10-23T11:52:34.418Z"
     },
     {
       "id": "usr-sup-1",
       "name": "Prof. Ayesha Siddiqui",
-      "email": "ayesha.siddiqui@saggcc.edu.pk",
-      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "email": "ayesha.siddiqui@smartfyp.app",
+      "passwordHash": "$2a$10$n/A41u6/5iLrfSgkkXfhPuCsf6H9WdyEbiaTOwJ95Q9d3ocK/KFRC",
       "role": "supervisor",
-      "department": "Department of Computer Science",
+      "department": "Computer Science",
       "designation": "Assistant Professor (Web & Software Engineering)",
       "phone": "+92-300-5550112",
       "regNo": "FAC-104",
@@ -29,15 +29,15 @@
         "Software Architecture"
       ],
       "active": true,
-      "createdAt": "2026-10-25T10:22:23.654Z"
+      "createdAt": "2026-10-25T11:52:34.420Z"
     },
     {
       "id": "usr-sup-2",
       "name": "Ms. Hina Gul",
-      "email": "hina.gul@saggcc.edu.pk",
-      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "email": "hina.gul@smartfyp.app",
+      "passwordHash": "$2a$10$n/A41u6/5iLrfSgkkXfhPuCsf6H9WdyEbiaTOwJ95Q9d3ocK/KFRC",
       "role": "supervisor",
-      "department": "Department of Computer Science",
+      "department": "Computer Science",
       "designation": "Lecturer (AI & Data Science)",
       "phone": "+92-301-5550198",
       "regNo": "FAC-112",
@@ -47,17 +47,17 @@
         "Database Systems"
       ],
       "active": true,
-      "createdAt": "2026-10-28T10:22:23.654Z"
+      "createdAt": "2026-10-28T11:52:34.420Z"
     },
     {
       "id": "usr-stu-1",
       "name": "Maryam Khan",
-      "email": "maryam.khan@saggcc.edu.pk",
-      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "email": "maryam.khan@smartfyp.app",
+      "passwordHash": "$2a$10$n/A41u6/5iLrfSgkkXfhPuCsf6H9WdyEbiaTOwJ95Q9d3ocK/KFRC",
       "role": "student",
-      "department": "Department of Computer Science",
+      "department": "Computer Science",
       "batch": "BS CS 2022-2026",
-      "regNo": "SBBWU-CS-2201",
+      "regNo": "CS-2201",
       "phone": "+92-333-5550101",
       "groupMembers": [
         "Maryam Khan",
@@ -65,17 +65,17 @@
         "Hifza Nadeem"
       ],
       "active": true,
-      "createdAt": "2026-11-02T10:22:23.654Z"
+      "createdAt": "2026-11-02T11:52:34.420Z"
     },
     {
       "id": "usr-stu-2",
       "name": "Fouzia Khan",
-      "email": "fouzia.khan@saggcc.edu.pk",
-      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "email": "fouzia.khan@smartfyp.app",
+      "passwordHash": "$2a$10$n/A41u6/5iLrfSgkkXfhPuCsf6H9WdyEbiaTOwJ95Q9d3ocK/KFRC",
       "role": "student",
-      "department": "Department of Computer Science",
+      "department": "Computer Science",
       "batch": "BS CS 2022-2026",
-      "regNo": "SBBWU-CS-2202",
+      "regNo": "CS-2202",
       "phone": "+92-333-5550102",
       "groupMembers": [
         "Maryam Khan",
@@ -83,17 +83,17 @@
         "Hifza Nadeem"
       ],
       "active": true,
-      "createdAt": "2026-11-02T10:22:23.654Z"
+      "createdAt": "2026-11-02T11:52:34.420Z"
     },
     {
       "id": "usr-stu-3",
       "name": "Hifza Nadeem",
-      "email": "hifza.nadeem@saggcc.edu.pk",
-      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "email": "hifza.nadeem@smartfyp.app",
+      "passwordHash": "$2a$10$n/A41u6/5iLrfSgkkXfhPuCsf6H9WdyEbiaTOwJ95Q9d3ocK/KFRC",
       "role": "student",
-      "department": "Department of Computer Science",
+      "department": "Computer Science",
       "batch": "BS CS 2022-2026",
-      "regNo": "SBBWU-CS-2203",
+      "regNo": "CS-2203",
       "phone": "+92-333-5550103",
       "groupMembers": [
         "Maryam Khan",
@@ -101,24 +101,24 @@
         "Hifza Nadeem"
       ],
       "active": true,
-      "createdAt": "2026-11-02T10:22:23.654Z"
+      "createdAt": "2026-11-02T11:52:34.420Z"
     },
     {
       "id": "usr-stu-4",
       "name": "Zainab Tariq",
-      "email": "zainab.tariq@saggcc.edu.pk",
-      "passwordHash": "$2a$10$H9WUj0OM0DNWUzGPHvjjUeW/Nshm0tGXWLwDpg2bvbBJrL7KElrTG",
+      "email": "zainab.tariq@smartfyp.app",
+      "passwordHash": "$2a$10$n/A41u6/5iLrfSgkkXfhPuCsf6H9WdyEbiaTOwJ95Q9d3ocK/KFRC",
       "role": "student",
-      "department": "Department of Computer Science",
+      "department": "Computer Science",
       "batch": "BS CS 2022-2026",
-      "regNo": "SBBWU-CS-2214",
+      "regNo": "CS-2214",
       "phone": "+92-345-5550140",
       "groupMembers": [
         "Zainab Tariq",
         "Sana Qureshi"
       ],
       "active": true,
-      "createdAt": "2026-11-06T10:22:23.655Z"
+      "createdAt": "2026-11-06T11:52:34.420Z"
     }
   ],
   "projects": [
@@ -148,29 +148,29 @@
         "methodology": "Agile iterative development across 10 weeks using React.js, React Router, Tailwind CSS, Node.js, Express.js, Firebase Auth/Firestore/Storage, and an AI API.",
         "technologies": "HTML, CSS, Tailwind CSS, JavaScript, React.js, Node.js, Express.js, Firebase Authentication, Cloud Firestore, Firebase Cloud Storage, AI API",
         "status": "Approved",
-        "submittedAt": "2026-11-10T10:22:23.671Z",
-        "reviewedAt": "2026-11-14T10:22:23.671Z",
+        "submittedAt": "2026-11-10T11:52:34.423Z",
+        "reviewedAt": "2026-11-14T11:52:34.423Z",
         "reviewerName": "Prof. Ayesha Siddiqui",
         "supervisorComment": "Well-structured and practically valuable proposal for our department. Clearly maintain the academic integrity boundary on the AI assistant module (suggestions only, no thesis writing). Approved to proceed with Phase 1.",
         "attachment": {
           "originalName": "Smart-FYP-Proposal.txt",
           "storedName": "sample-proposal-smart-fyp.txt",
           "mimeType": "text/plain",
-          "size": 426,
-          "uploadedAt": "2026-11-10T10:22:23.671Z"
+          "size": 201,
+          "uploadedAt": "2026-11-10T11:52:34.423Z"
         },
         "history": [
           {
             "status": "Pending Review",
             "note": "Initial proposal submitted by Maryam Khan (on behalf of group).",
             "by": "Maryam Khan",
-            "at": "2026-11-10T10:22:23.671Z"
+            "at": "2026-11-10T11:52:34.423Z"
           },
           {
             "status": "Approved",
             "note": "Approved with note to keep AI scope strictly limited to wording improvement and milestone planning.",
             "by": "Prof. Ayesha Siddiqui",
-            "at": "2026-11-14T10:22:23.671Z"
+            "at": "2026-11-14T11:52:34.423Z"
           }
         ]
       },
@@ -182,8 +182,8 @@
         "notes": "",
         "attachment": null
       },
-      "createdAt": "2026-11-07T10:22:23.671Z",
-      "updatedAt": "2026-12-21T10:22:23.671Z"
+      "createdAt": "2026-11-07T11:52:34.423Z",
+      "updatedAt": "2026-12-21T11:52:34.423Z"
     },
     {
       "id": "proj-2",
@@ -208,7 +208,7 @@
         "methodology": "Component-driven web architecture with Express REST API and Firestore real-time updates.",
         "technologies": "React.js, Tailwind CSS, Node.js, Express.js, Cloud Firestore",
         "status": "Pending Review",
-        "submittedAt": "2026-12-18T10:22:23.671Z",
+        "submittedAt": "2026-12-18T11:52:34.423Z",
         "reviewedAt": null,
         "reviewerName": null,
         "supervisorComment": "",
@@ -218,7 +218,7 @@
             "status": "Pending Review",
             "note": "Proposal submitted for initial supervisor evaluation.",
             "by": "Zainab Tariq",
-            "at": "2026-12-18T10:22:23.671Z"
+            "at": "2026-12-18T11:52:34.423Z"
           }
         ]
       },
@@ -230,43 +230,8 @@
         "notes": "",
         "attachment": null
       },
-      "createdAt": "2026-12-10T10:22:23.671Z",
-      "updatedAt": "2026-12-18T10:22:23.671Z"
-    },
-    {
-      "id": "proj-b1ed74f9",
-      "title": "Untitled FYP Proposal",
-      "domain": "Computer Science",
-      "session": "2025-2026",
-      "studentIds": [],
-      "leadStudentId": "usr-65451af4",
-      "supervisorId": "usr-sup-1",
-      "status": "Proposal Draft",
-      "proposal": {
-        "title": "",
-        "abstract": "",
-        "problemStatement": "",
-        "objectives": [],
-        "methodology": "",
-        "technologies": "",
-        "status": "Draft",
-        "submittedAt": null,
-        "reviewedAt": null,
-        "reviewerName": null,
-        "supervisorComment": "",
-        "attachment": null,
-        "history": []
-      },
-      "finalReport": {
-        "status": "Not Submitted",
-        "submittedAt": null,
-        "reviewedAt": null,
-        "supervisorComment": "",
-        "notes": "",
-        "attachment": null
-      },
-      "createdAt": "2026-12-22T10:35:39.100Z",
-      "updatedAt": "2026-12-22T10:35:39.100Z"
+      "createdAt": "2026-12-10T11:52:34.423Z",
+      "updatedAt": "2026-12-18T11:52:34.423Z"
     }
   ],
   "tasks": [
@@ -282,7 +247,7 @@
       "priority": "High",
       "assignee": "Maryam Khan",
       "source": "Supervisor",
-      "createdAt": "2026-11-15T10:22:23.671Z"
+      "createdAt": "2026-11-15T11:52:34.423Z"
     },
     {
       "id": "tsk-2",
@@ -296,7 +261,7 @@
       "priority": "High",
       "assignee": "Fouzia Khan",
       "source": "Supervisor",
-      "createdAt": "2026-11-15T10:22:23.671Z"
+      "createdAt": "2026-11-15T11:52:34.423Z"
     },
     {
       "id": "tsk-3",
@@ -310,7 +275,7 @@
       "priority": "High",
       "assignee": "Hifza Nadeem",
       "source": "Supervisor",
-      "createdAt": "2026-11-22T10:22:23.671Z"
+      "createdAt": "2026-11-22T11:52:34.423Z"
     },
     {
       "id": "tsk-4",
@@ -324,7 +289,7 @@
       "priority": "High",
       "assignee": "All Members",
       "source": "Supervisor",
-      "createdAt": "2026-11-30T10:22:23.671Z"
+      "createdAt": "2026-11-30T11:52:34.423Z"
     },
     {
       "id": "tsk-5",
@@ -338,7 +303,7 @@
       "priority": "High",
       "assignee": "Maryam Khan",
       "source": "Supervisor",
-      "createdAt": "2026-12-08T10:22:23.671Z"
+      "createdAt": "2026-12-08T11:52:34.423Z"
     },
     {
       "id": "tsk-6",
@@ -352,7 +317,7 @@
       "priority": "Medium",
       "assignee": "Fouzia Khan",
       "source": "Supervisor",
-      "createdAt": "2026-12-08T10:22:23.671Z"
+      "createdAt": "2026-12-08T11:52:34.423Z"
     },
     {
       "id": "tsk-7",
@@ -366,7 +331,7 @@
       "priority": "Medium",
       "assignee": "Hifza Nadeem",
       "source": "Supervisor",
-      "createdAt": "2026-12-12T10:22:23.671Z"
+      "createdAt": "2026-12-12T11:52:34.423Z"
     },
     {
       "id": "tsk-8",
@@ -380,7 +345,7 @@
       "priority": "High",
       "assignee": "All Members",
       "source": "Supervisor",
-      "createdAt": "2026-12-12T10:22:23.672Z"
+      "createdAt": "2026-12-12T11:52:34.423Z"
     }
   ],
   "weeklyReports": [
@@ -394,7 +359,7 @@
       "nextSteps": "Start building Student, Supervisor, and Administrator dashboard interfaces.",
       "blockers": "Pending institutional Firebase project credentials; local demo mode is active for testing.",
       "submittedBy": "Hifza Nadeem",
-      "submittedAt": "2026-12-07T10:22:23.672Z",
+      "submittedAt": "2026-12-07T11:52:34.423Z",
       "attachment": null,
       "comments": [
         {
@@ -403,7 +368,7 @@
           "authorName": "Prof. Ayesha Siddiqui",
           "authorRole": "supervisor",
           "text": "Great progress on the architecture. Dual mode (local + Firebase) is a smart fallback for departmental viva demos.",
-          "createdAt": "2026-12-08T10:22:23.672Z"
+          "createdAt": "2026-12-08T11:52:34.423Z"
         }
       ]
     },
@@ -417,7 +382,7 @@
       "nextSteps": "Upload Literature Review v1 and refine AI wording assistant prompts.",
       "blockers": "None at this stage.",
       "submittedBy": "Maryam Khan",
-      "submittedAt": "2026-12-17T10:22:23.672Z",
+      "submittedAt": "2026-12-17T11:52:34.423Z",
       "attachment": null,
       "comments": [
         {
@@ -426,7 +391,7 @@
           "authorName": "Prof. Ayesha Siddiqui",
           "authorRole": "supervisor",
           "text": "UI looks clean and easy to navigate. Please make sure the AI assistant displays a clear academic integrity reminder.",
-          "createdAt": "2026-12-19T10:22:23.672Z"
+          "createdAt": "2026-12-19T11:52:34.423Z"
         }
       ]
     }
@@ -445,20 +410,20 @@
           "originalName": "Chapter1-Introduction-v1.txt",
           "storedName": "sample-ch1-intro-v2.txt",
           "mimeType": "text/plain",
-          "size": 748,
+          "size": 635,
           "notes": "Initial draft covering background, problem statement, and objectives.",
           "uploadedBy": "Maryam Khan",
-          "uploadedAt": "2026-12-02T10:22:23.672Z"
+          "uploadedAt": "2026-12-02T11:52:34.424Z"
         },
         {
           "versionNumber": 2,
           "originalName": "Chapter1-Introduction-v2.txt",
           "storedName": "sample-ch1-intro-v2.txt",
           "mimeType": "text/plain",
-          "size": 748,
+          "size": 635,
           "notes": "Added scope boundaries and refined problem statement as requested.",
           "uploadedBy": "Maryam Khan",
-          "uploadedAt": "2026-12-12T10:22:23.672Z"
+          "uploadedAt": "2026-12-12T11:52:34.424Z"
         }
       ],
       "comments": [
@@ -470,7 +435,7 @@
           "text": "Please clarify the exact scope of the AI module in Section 1.3 and tighten the problem statement.",
           "action": "Corrections Requested",
           "versionNumber": 1,
-          "createdAt": "2026-12-05T10:22:23.672Z"
+          "createdAt": "2026-12-05T11:52:34.424Z"
         },
         {
           "id": "chc-2",
@@ -480,10 +445,10 @@
           "text": "Much clearer now. Chapter 1 (Introduction) is approved.",
           "action": "Approved",
           "versionNumber": 2,
-          "createdAt": "2026-12-14T10:22:23.672Z"
+          "createdAt": "2026-12-14T11:52:34.424Z"
         }
       ],
-      "updatedAt": "2026-12-14T10:22:23.672Z"
+      "updatedAt": "2026-12-14T11:52:34.424Z"
     },
     {
       "id": "ch-p1-2",
@@ -501,7 +466,7 @@
           "size": 401,
           "notes": "Reviewed 8 existing FYP management portals and identified research gaps.",
           "uploadedBy": "Fouzia Khan",
-          "uploadedAt": "2026-12-16T10:22:23.672Z"
+          "uploadedAt": "2026-12-16T11:52:34.424Z"
         }
       ],
       "comments": [
@@ -513,10 +478,10 @@
           "text": "Add a comparative feature table contrasting existing tools against your proposed system, and include 3 more recent citations (2022–2025).",
           "action": "Corrections Requested",
           "versionNumber": 1,
-          "createdAt": "2026-12-20T10:22:23.672Z"
+          "createdAt": "2026-12-20T11:52:34.424Z"
         }
       ],
-      "updatedAt": "2026-12-20T10:22:23.672Z"
+      "updatedAt": "2026-12-20T11:52:34.424Z"
     },
     {
       "id": "ch-p1-3",
@@ -527,7 +492,7 @@
       "status": "Not Submitted",
       "versions": [],
       "comments": [],
-      "updatedAt": "2026-11-07T10:22:23.672Z"
+      "updatedAt": "2026-11-07T11:52:34.424Z"
     },
     {
       "id": "ch-p1-4",
@@ -538,7 +503,7 @@
       "status": "Not Submitted",
       "versions": [],
       "comments": [],
-      "updatedAt": "2026-11-07T10:22:23.672Z"
+      "updatedAt": "2026-11-07T11:52:34.424Z"
     },
     {
       "id": "ch-p1-5",
@@ -549,7 +514,7 @@
       "status": "Not Submitted",
       "versions": [],
       "comments": [],
-      "updatedAt": "2026-11-07T10:22:23.672Z"
+      "updatedAt": "2026-11-07T11:52:34.424Z"
     },
     {
       "id": "ch-p2-1",
@@ -560,7 +525,7 @@
       "status": "Not Submitted",
       "versions": [],
       "comments": [],
-      "updatedAt": "2026-12-10T10:22:23.673Z"
+      "updatedAt": "2026-12-10T11:52:34.424Z"
     },
     {
       "id": "ch-p2-2",
@@ -571,7 +536,7 @@
       "status": "Not Submitted",
       "versions": [],
       "comments": [],
-      "updatedAt": "2026-12-10T10:22:23.673Z"
+      "updatedAt": "2026-12-10T11:52:34.424Z"
     },
     {
       "id": "ch-p2-3",
@@ -582,7 +547,7 @@
       "status": "Not Submitted",
       "versions": [],
       "comments": [],
-      "updatedAt": "2026-12-10T10:22:23.673Z"
+      "updatedAt": "2026-12-10T11:52:34.424Z"
     },
     {
       "id": "ch-p2-4",
@@ -593,7 +558,7 @@
       "status": "Not Submitted",
       "versions": [],
       "comments": [],
-      "updatedAt": "2026-12-10T10:22:23.673Z"
+      "updatedAt": "2026-12-10T11:52:34.424Z"
     },
     {
       "id": "ch-p2-5",
@@ -604,62 +569,7 @@
       "status": "Not Submitted",
       "versions": [],
       "comments": [],
-      "updatedAt": "2026-12-10T10:22:23.673Z"
-    },
-    {
-      "id": "ch-proj-b1ed74f9-1",
-      "projectId": "proj-b1ed74f9",
-      "key": "introduction",
-      "title": "Introduction",
-      "order": 1,
-      "status": "Not Submitted",
-      "versions": [],
-      "comments": [],
-      "updatedAt": "2026-12-22T10:35:39.101Z"
-    },
-    {
-      "id": "ch-proj-b1ed74f9-2",
-      "projectId": "proj-b1ed74f9",
-      "key": "literature_review",
-      "title": "Literature Review",
-      "order": 2,
-      "status": "Not Submitted",
-      "versions": [],
-      "comments": [],
-      "updatedAt": "2026-12-22T10:35:39.101Z"
-    },
-    {
-      "id": "ch-proj-b1ed74f9-3",
-      "projectId": "proj-b1ed74f9",
-      "key": "methodology",
-      "title": "Methodology",
-      "order": 3,
-      "status": "Not Submitted",
-      "versions": [],
-      "comments": [],
-      "updatedAt": "2026-12-22T10:35:39.101Z"
-    },
-    {
-      "id": "ch-proj-b1ed74f9-4",
-      "projectId": "proj-b1ed74f9",
-      "key": "results",
-      "title": "Results",
-      "order": 4,
-      "status": "Not Submitted",
-      "versions": [],
-      "comments": [],
-      "updatedAt": "2026-12-22T10:35:39.101Z"
-    },
-    {
-      "id": "ch-proj-b1ed74f9-5",
-      "projectId": "proj-b1ed74f9",
-      "key": "conclusion",
-      "title": "Conclusion",
-      "order": 5,
-      "status": "Not Submitted",
-      "versions": [],
-      "comments": [],
-      "updatedAt": "2026-12-22T10:35:39.101Z"
+      "updatedAt": "2026-12-10T11:52:34.424Z"
     }
   ]
 }

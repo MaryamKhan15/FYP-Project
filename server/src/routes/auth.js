@@ -11,9 +11,9 @@ router.get('/demo-accounts', (req, res) => {
   res.json({
     passwordHint: 'Password123!',
     accounts: [
-      { role: 'student', name: 'Maryam Khan', email: 'maryam.khan@saggcc.edu.pk', detail: 'BS CS • Smart FYP Group' },
-      { role: 'supervisor', name: 'Prof. Ayesha Siddiqui', email: 'ayesha.siddiqui@saggcc.edu.pk', detail: 'Assistant Professor • CS' },
-      { role: 'admin', name: 'Dr. Sadia Afridi', email: 'admin@saggcc.edu.pk', detail: 'FYP Coordinator • Admin' }
+      { role: 'student', name: 'Maryam Khan', email: 'maryam.khan@smartfyp.app', detail: 'BS CS • Smart FYP Group' },
+      { role: 'supervisor', name: 'Prof. Ayesha Siddiqui', email: 'ayesha.siddiqui@smartfyp.app', detail: 'Assistant Professor • CS' },
+      { role: 'admin', name: 'Dr. Sadia Afridi', email: 'admin@smartfyp.app', detail: 'FYP Coordinator • Admin' }
     ]
   });
 });
@@ -43,10 +43,10 @@ router.post('/register', (req, res) => {
     email: normalizedEmail,
     passwordHash: bcrypt.hashSync(password, 10),
     role: assignedRole,
-    department: department?.trim() || 'Department of Computer Science',
+    department: department?.trim() || 'Computer Science',
     batch: assignedRole === 'student' ? (batch?.trim() || 'BS CS 2022-2026') : undefined,
     designation: assignedRole === 'supervisor' ? 'Lecturer' : undefined,
-    regNo: regNo?.trim() || (assignedRole === 'student' ? `SBBWU-CS-${Math.floor(2300 + Math.random() * 600)}` : `FAC-${Math.floor(200 + Math.random() * 99)}`),
+    regNo: regNo?.trim() || (assignedRole === 'student' ? `CS-${Math.floor(2300 + Math.random() * 600)}` : `FAC-${Math.floor(200 + Math.random() * 99)}`),
     phone: phone?.trim() || '',
     groupMembers: Array.isArray(groupMembers) && groupMembers.length > 0 ? groupMembers : [name.trim()],
     active: true,

@@ -81,7 +81,7 @@ router.post('/users', (req, res) => {
     email: normalized,
     passwordHash: bcrypt.hashSync(password, 10),
     role,
-    department: department?.trim() || 'Department of Computer Science',
+    department: department?.trim() || 'Computer Science',
     regNo: regNo?.trim() || '',
     batch: role === 'student' ? (batch?.trim() || 'BS CS 2022-2026') : undefined,
     designation: role !== 'student' ? (designation?.trim() || (role === 'supervisor' ? 'Lecturer' : 'FYP Administrator')) : undefined,

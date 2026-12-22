@@ -1,10 +1,6 @@
 # Smart FYP Management & Progress Tracking System with AI Assistance
 
-**Department of Computer Science**  
-Shaheed Alamzeb Government Girls Commerce College, Dalazak Road, Peshawar  
-*Affiliated with Shaheed Benazir Bhutto Women University, Peshawar*
-
-**Submitted By:** Maryam Khan, Fouzia Khan, Hifza Nadeem
+A role-based Final Year Project management, progress tracking, and thesis review web platform.
 
 ---
 
@@ -99,9 +95,9 @@ All seeded accounts use password: **`Password123!`**
 
 | Role | Name | Email |
 | --- | --- | --- |
-| **Student** | Maryam Khan | `maryam.khan@saggcc.edu.pk` |
-| **Supervisor** | Prof. Ayesha Siddiqui | `ayesha.siddiqui@saggcc.edu.pk` |
-| **Administrator** | Dr. Sadia Afridi | `admin@saggcc.edu.pk` |
+| **Student** | Maryam Khan | `maryam.khan@smartfyp.app` |
+| **Supervisor** | Prof. Ayesha Siddiqui | `ayesha.siddiqui@smartfyp.app` |
+| **Administrator** | Dr. Sadia Afridi | `admin@smartfyp.app` |
 
 *(Quick one-click demo login buttons are also available on the Sign In page.)*
 
