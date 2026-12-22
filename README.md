@@ -1,71 +1,66 @@
-# Smart FYP Management & Progress Tracking System with AI Assistance
+# Smart FYP Management & Progress Tracking System
 
-A role-based Final Year Project management, progress tracking, and thesis review web platform.
+A role-based Final Year Project (FYP) management, progress tracking, and thesis review web application.
 
 ---
 
 ## Overview
 
-A centralized, role-based web platform designed to manage the complete Final Year Project (FYP) lifecycle — from proposal submission and supervisor review to tasks & milestones, weekly progress updates, chapter-wise thesis uploads & revisions, final report approval, and administrator oversight.
+A centralized web platform that manages the FYP lifecycle across three dedicated role-based portals (**Student**, **Supervisor**, and **Administrator**) — covering proposal submission and review, task and milestone tracking, weekly progress updates, chapter-wise thesis uploads with version history, final report review, and CSV record export.
 
-Includes a **strictly scoped AI Assistance module** that improves proposal wording clarity and suggests initial 10-week task/milestone plans (it never writes thesis chapters or makes academic decisions).
+Includes a scoped **AI Assistant** for proposal wording refinement and initial task/milestone suggestions. It does not write thesis chapters or make academic approval decisions.
 
 ---
 
-## Tech Stack
+## Tech Stack (Active)
 
 | Layer | Technologies |
 | --- | --- |
-| **Frontend** | React.js (Vite), React Router, Tailwind CSS, Lucide Icons, Firebase JS SDK |
+| **Frontend** | React.js (Vite), React Router, Tailwind CSS, Lucide Icons |
 | **Backend** | Node.js, Express.js, JWT Auth (`bcryptjs` + `jsonwebtoken`), Multer file uploads |
-| **Database & Storage** | Dual mode: persistent local JSON store (`server/data/db.json` + `server/uploads/`) out of the box, plus ready-to-connect **Firebase Auth, Cloud Firestore, and Firebase Cloud Storage** (`firebase.json`, `firestore.rules`, `storage.rules`) |
-| **AI Assistance** | Live **Google Gemini API** or **OpenAI API** via `.env`, with built-in offline academic assistant fallback |
+| **Database & File Storage** | Local JSON persistence (`server/data/db.json`) & local uploads (`server/uploads/`) |
+| **AI Assistant** | Built-in offline academic assistant (supports optional Gemini or OpenAI API key via `server/.env`) |
 
 ---
 
-## Modules & Features
+## Implemented Modules & Features
 
-### 1. Student Module
-- Account creation & sign-in
-- Proposal drafting, document upload, submission, revision resubmission, and status history
-- Assigned supervisor & group member details
-- Tasks & milestones tracking (`To Do` / `In Progress` / `Completed`) with deadlines & progress bar
-- Weekly progress updates with file attachments and supervisor feedback threads
-- **Thesis Chapters Module** (separate uploads, version history `v1`/`v2`/..., comments, and correction requests):
+### 1. Student Portal
+- Sign in and self-registration
+- Proposal drafting, document upload, submission, revision resubmission, and review history
+- Assigned supervisor details and project group overview
+- Task & milestone tracking (`To Do` / `In Progress` / `Completed`) with deadlines and progress charts
+- Weekly progress updates with file attachments and threaded supervisor feedback
+- **Thesis Chapters** (separate uploads, version history `v1`/`v2`/..., comments, and correction requests):
   1. Introduction
   2. Literature Review
   3. Methodology
   4. Results
   5. Conclusion
-- Final thesis / project report submission with readiness checklist
+- Final thesis / project report submission with chapter readiness checklist
 - **AI Assistant**:
-  - Proposal wording & academic clarity improver
-  - Initial 10-week task & milestone plan generator (with one-click import into Tasks)
+  - Proposal wording & clarity improver
+  - Initial task/milestone plan generator (with one-click import into Tasks)
 
-### 2. Supervisor Module
-- Dashboard summarizing assigned student groups, pending proposals, pending chapter reviews, and final reports
-- Proposal review (Approve / Reject / Request Revisions with written remarks)
-- Project detail view: create/delete tasks & milestones, monitor weekly reports, send feedback
-- Chapter-wise thesis review: download submitted versions, post comments, request corrections, or approve chapters
-- Final thesis / project report review & final status recording
+### 2. Supervisor Portal
+- Dashboard with group progress comparison and review status charts
+- Proposal review (Approve / Reject / Request Revisions with comments)
+- Project detail view: assign/delete tasks & milestones, review weekly updates, leave feedback
+- Chapter-wise thesis review: download submitted versions, add comments, request corrections, or approve chapters
+- Final thesis / project report review and approval status recording
 
-### 3. Administrator Module
-- System-wide KPI overview (students, supervisors, projects, proposal & chapter status)
+### 3. Administrator Portal
+- Overview dashboard with role distribution and milestone completion charts
 - User account management (create, edit roles, activate/deactivate, delete, filter & search)
-- FYP project record management & supervisor/student assignment
-- Consolidated departmental records table & **CSV Export**
+- Project record management and supervisor/student assignment
+- Consolidated project records table with search and **CSV Export**
 
 ---
 
-## Quick Start (Windows / macOS / Linux)
+## Quick Start
 
 ### Prerequisite
-Install **Node.js LTS (v18+)** if not already installed:
-- Download from https://nodejs.org/  
-- Or on Windows via PowerShell:
-  ```powershell
-  winget install OpenJS.NodeJS.LTS
-  ```
+- **Node.js LTS (v18+)**
 
 ### 1. Install Dependencies
 From the root `FYP/` folder:
@@ -73,16 +68,16 @@ From the root `FYP/` folder:
 npm run install:all
 ```
 
-### 2. Run Both Frontend & Backend
+### 2. Run Development Servers
 ```bash
 npm run dev
 ```
-- **Frontend (React + Tailwind):** http://localhost:5173
-- **Backend (Express API):** http://localhost:5000/api/health
+- **Frontend:** http://localhost:5173
+- **Backend API:** http://localhost:5000/api/health
 
-*(To run them separately: `npm run dev:server` and `npm run dev:client`.)*
+*(Run separately with `npm run dev:server` and `npm run dev:client`.)*
 
-### 3. Production Build (Frontend)
+### 3. Build Frontend for Production
 ```bash
 npm run build
 ```
@@ -91,7 +86,7 @@ npm run build
 
 ## Demo Accounts (Pre-Seeded)
 
-All seeded accounts use password: **`Password123!`**
+Password for all demo accounts: **`Password123!`**
 
 | Role | Name | Email |
 | --- | --- | --- |
@@ -99,42 +94,24 @@ All seeded accounts use password: **`Password123!`**
 | **Supervisor** | Prof. Ayesha Siddiqui | `ayesha.siddiqui@smartfyp.app` |
 | **Administrator** | Dr. Sadia Afridi | `admin@smartfyp.app` |
 
-*(Quick one-click demo login buttons are also available on the Sign In page.)*
+*(One-click demo sign-in buttons are also available on the login page.)*
 
 ---
 
-## Optional: Connecting Live AI API (Gemini or OpenAI)
+## Optional: Enable Live AI API
 
+The AI Assistant runs in offline rule-based mode by default. To connect a live AI model:
 1. Copy `server/.env.example` to `server/.env`.
-2. Add either `GEMINI_API_KEY` or `OPENAI_API_KEY`:
-   ```env
-   GEMINI_API_KEY=your_key_here
-   AI_MODEL=gemini-2.0-flash
-   ```
-3. Restart the server. The AI Assistant badge will switch automatically from **Built-in Academic Assistant (Offline Mode)** to **Google Gemini API** (or **OpenAI API**).
+2. Set either `GEMINI_API_KEY` or `OPENAI_API_KEY` (and optional `AI_MODEL`).
+3. Restart the backend server.
 
 ---
 
-## Optional: Connecting Firebase (Auth, Firestore, Storage)
-
-1. Create a project in the [Firebase Console](https://console.firebase.google.com/).
-2. Enable **Authentication** (Email/Password), **Cloud Firestore**, and **Firebase Storage**.
-3. Deploy the included security rules (`firebase.json`, `firestore.rules`, `storage.rules`):
-   ```bash
-   npx firebase-tools deploy --only firestore:rules,storage:rules
-   ```
-4. Copy `client/.env.example` to `client/.env`, paste your Firebase web config values, and set `VITE_DATA_MODE=firebase`.
-
----
-
-## Folder Structure
+## Project Structure
 
 ```text
 FYP/
 ├── package.json            # Root scripts (install:all, dev, build)
-├── firebase.json           # Firebase rules configuration
-├── firestore.rules         # Production Cloud Firestore security rules
-├── storage.rules           # Production Firebase Cloud Storage rules
 ├── server/                 # Node.js + Express.js REST API
 │   ├── .env.example
 │   ├── data/db.json        # Auto-created & seeded on first start
@@ -147,15 +124,15 @@ FYP/
 │       └── routes/         # auth, projects, tasks, progress, chapters, ai, admin, files
 └── client/                 # React + Vite + Tailwind CSS frontend
     ├── .env.example
+    ├── public/favicon.svg
     └── src/
         ├── App.jsx
-        ├── config/firebase.js
         ├── context/        # AuthContext, ToastContext
         ├── services/api.js
-        ├── components/     # Layout, Modal, StatusBadge, StatCard, FileUploadField
+        ├── components/     # Layout, Charts, Modal, StatusBadge, StatCard, FileUploadField
         └── pages/
             ├── LandingPage.jsx, LoginPage.jsx, RegisterPage.jsx
-            ├── student/    # 7 Student module pages
-            ├── supervisor/ # 5 Supervisor module pages
-            └── admin/      # 4 Administrator module pages
+            ├── student/    # 7 Student portal pages
+            ├── supervisor/ # 5 Supervisor portal pages
+            └── admin/      # 4 Administrator portal pages
 ```
